@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Narjar Studios creates fun, engaging mobile games for everyone.">
+<title>Narjar Studios | Mobile Games</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: #080f20;
+    color: #ffffff;
+    line-height: 1.6;
+}
+header {
+    padding: 24px;
+    text-align: center;
+    background: #0b1428;
+    border-bottom: 1px solid #253650;
+}
+.brand {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+.brand span {
+    color: #38bdf8;
+}
+nav {
+    margin-top: 12px;
+}
+nav a {
+    color: #b9c8dc;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: radial-gradient(ellipse at top, #193b70, #080f20 75%);
+}
+.hero h1 {
+    font-size: clamp(34px, 6vw, 60px);
+    line-height: 1.15;
+    margin: 0 0 20px;
+}
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #b9c8dc;
+    font-size: 18px;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 24px;
+}
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.game-card {
+    background: #111e35;
+    border: 1px solid #29466c;
+    border-radius: 22px;
+    padding: 40px 25px;
+    text-align: center;
+}
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(2, 65px);
+    gap: 8px;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+.tile {
+    padding: 15px 0;
+    border-radius: 12px;
+    font-size: 26px;
+    font-weight: bold;
+}
+.tile:nth-child(1) { background: #2563eb; }
+.tile:nth-child(2) { background: #0891b2; }
+.tile:nth-child(3) { background: #7c3aed; }
+.tile:nth-child(4) { background: #d97706; }
+.game-card h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+.game-card p {
+    color: #b9c8dc;
+    max-width: 580px;
+    margin: 15px auto;
+}
+.status {
+    display: inline-block;
+    color: #7dd3fc;
+    background: #18334d;
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+.button:hover {
+    background: #1d4ed8;
+}
+.coming-soon {
+    margin-top: 24px;
+    padding: 35px 20px;
+    border: 1px dashed #354964;
+    border-radius: 18px;
+    text-align: center;
+    color: #b9c8dc;
+}
+.about {
+    text-align: center;
+    max-width: 720px;
+    margin: auto;
+}
+.about p {
+    color: #b9c8dc;
+}
+a {
+    color: #7dd3fc;
+}
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #0b1428;
+    border-top: 1px solid #253650;
+    color: #94a3b8;
+    font-size: 14px;
+}
+footer a {
+    margin: 0 10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="brand">NARJAR <span>STUDIOS</span></div>
+    <nav>
+        <a href="#games">Our Games</a>
+        <a href="#about">About Us</a>
+        <a href="#support">Support</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Simple Games.<br>Endless Fun.</h1>
+    <p>Discover entertaining mobile games that are easy to learn, challenging to master, and fun to play anytime.</p>
+</section>
+
+<main>
+    <section class="container" id="games">
+        <h2 class="section-title">Our Games</h2>
+
+        <div class="game-card">
+            <div class="tiles" aria-hidden="true">
+                <div class="tile">2</div>
+                <div class="tile">4</div>
+                <div class="tile">8</div>
+                <div class="tile">16</div>
+            </div>
+
+            <span class="status">AVAILABLE NOW</span>
+
+            <h2>Number Rush: Merge &amp; Conquer</h2>
+
+            <p>Think ahead. Merge smarter. Conquer the board.</p>
+
+            <p>Merge matching numbers, build powerful combos, and challenge yourself across 20 levels in Rush Mode, or chase your personal best in Endless Mode.</p>
+
+            <p>Free to play on iPhone.</p>
+
+            <a class="button" href="https://apps.apple.com/us/app/number-rush-merge-conquer/id6843509096">Download on the App Store</a>
+        </div>
+
+        <div class="coming-soon">
+            <h2>More Games Coming Soon</h2>
+            <p>We're working on new puzzles, challenges, and exciting ways to play. Stay tuned!</p>
+        </div>
+    </section>
+
+    <section class="container about" id="about">
+        <h2>About Narjar Studios</h2>
+        <p>Narjar Studios is an independent mobile game developer focused on creating enjoyable, accessible games for casual players.</p>
+        <p>Our philosophy is simple: games should be fun, easy to pick up, and worth coming back to. We believe in keeping gameplay enjoyable without unnecessary interruptions.</p>
+    </section>
+
+    <section class="container about" id="support">
+        <h2>Contact &amp; Support</h2>
+        <p>Have a question, suggestion, or need help with one of our games? We'd love to hear from you.</p>
+        <p><a href="mailto:narjarstudios.support@gmail.com">narjarstudios.support@gmail.com</a></p>
+    </section>
+</main>
+
+<footer>
+    <p>
+        <a href="https://sites.google.com/view/narjar-studios/privacy-policy">Privacy Policy</a>
+        <a href="mailto:narjarstudios.support@gmail.com">Contact Us</a>
+    </p>
+    <p>&copy; 2026 Narjar Studios. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
